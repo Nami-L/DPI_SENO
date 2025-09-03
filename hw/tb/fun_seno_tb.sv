@@ -4,7 +4,7 @@ module tb;
 import "DPI-C" function real seno (input real x);
 
 
-real angulo = 3.1415/2 ;
+real angulo = 3.1415 ;
 real resultado;
 
 initial begin
